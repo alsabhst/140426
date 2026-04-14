@@ -1,0 +1,70 @@
+/* Mobile */ 
+.container {
+    display: grid;
+    min-height: 100vh;
+    grid-template-areas: 
+    "header"
+    "nav"
+    "content"
+    "ads"
+    "footer";
+    grid-auto-rows: auto auto 1fr auto auto;
+    padding: 10px;
+    gap: 10px;
+}
+
+header {
+    grid-area: header;
+    background-color: lightcoral;
+}
+nav {
+    grid-area: nav;
+    background-color: lightblue;
+}
+.content {
+    grid-area: content;
+    background-color: lightgreen;
+}
+.ads {
+    grid-area: ads;
+    background-color: lightyellow;
+}
+footer {
+    grid-area: footer;
+    background-color: lightgray;
+}
+@media screen and (min-width:768px) {
+    .container {
+        grid-template-areas: 
+        "header header header"
+        "nav content ads"
+        "footer footer footer";
+        grid-template-columns: 200px ifr 200px;
+        grid-template-rows: auto 1fr auto;
+    }
+    
+}
+/* tablet */
+@media screen and (min-width:768px) and (max-width:1023px) {
+    .container {
+        grid-template-areas: 
+        "header header"
+        "nav content"
+        "ads ads"
+        "footer footer";
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr auto auto;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width:1024px) {
+    .container {
+        grid-template-areas: 
+        "header header header"
+        "nav content ads"
+        "footer footer footer";
+        grid-template-columns: 200px 1fr 200px;
+        grid-template-rows: auto 1fr auto;
+    }
+}
